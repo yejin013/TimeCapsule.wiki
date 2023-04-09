@@ -1,6 +1,7 @@
 Welcome to the TimeCapsule wiki!
 
 FrontEnd
+- 김예리
 - 남지원
 - 이재익
 
